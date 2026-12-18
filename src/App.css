@@ -1,0 +1,155 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Lato:wght@400;700&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #faf9f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* ---------- Book spread ---------- */
+.spread {
+  --accent: #8a2b1f;
+  --ink: #2b1d14;
+  --ink-soft: #5a4636;
+  --paper: #f6efe3;
+  --rule: #cdbfa8;
+  --photo-bg: #e8dcc8;
+
+  width: 1600px;
+  height: 1000px;
+  display: flex;
+  padding: 24px;
+  background: var(--ink);
+  color: var(--ink);
+  font-family: "Lato", sans-serif;
+}
+
+.page {
+  flex: 1;
+  padding: 56px 64px;
+  display: flex;
+  flex-direction: column;
+  background: var(--paper);
+}
+
+.page--left {
+  gap: 28px;
+  border-right: 2px solid var(--rule);
+  box-shadow: inset -24px 0 28px -20px rgba(43, 29, 20, 0.28);
+}
+
+.page--right {
+  gap: 16px;
+  box-shadow: inset 24px 0 28px -20px rgba(43, 29, 20, 0.28);
+}
+
+/* ---------- Header ---------- */
+.menu-header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.menu-header__restaurant {
+  font-size: 14px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.menu-header__title {
+  margin: 0;
+  font-family: "Playfair Display", serif;
+  font-size: 56px;
+  line-height: 1.1;
+  font-weight: 700;
+}
+
+/* ---------- Menu sections ---------- */
+.menu-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.menu-section__title {
+  margin: 0;
+  font-family: "Playfair Display", serif;
+  font-size: 28px;
+  color: var(--accent);
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 8px;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.menu-item__name {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.menu-item__desc {
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--ink-soft);
+}
+
+.menu-item__price {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* ---------- Dish photos ----------
+   Put your images in an /images folder next to this file
+   (or change the paths below). Recommended sizes:
+   main: 1000 x 800 px, starter & dessert: 600 x 540 px */
+.photo {
+  background-color: var(--photo-bg); /* shown until the image loads */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.photo--main {
+  width: 100%;
+  height: 500px;
+  background-image: url("./images/main-dish.png");
+}
+
+.photo-row {
+  display: flex;
+  gap: 16px;
+}
+
+.photo--starter {
+  flex: 1;
+  height: 270px;
+  background-image: url("./images/starter.jpg");
+}
+
+.photo--dessert {
+  flex: 1;
+  height: 270px;
+  background-image: url("./images/dessert.jpg");
+}
+
+/* ---------- Footer ---------- */
+.menu-footer {
+  margin-top: auto;
+  text-align: center;
+  font-size: 14px;
+  letter-spacing: 2px;
+  color: var(--ink-soft);
+}
